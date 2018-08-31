@@ -1,0 +1,14 @@
+{
+  "name": "ecommerce-microservices",
+  "version": "1.0.0",
+  "description": "Microservices-based e-commerce platform with Stripe, inventory, and order management",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest --coverage",
+    "lint": "eslint src/"
+  },
+  "keywords": [],
+  "author": "diazeddy",
+  "license": "MIT"
+}
